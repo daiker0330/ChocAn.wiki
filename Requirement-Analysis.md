@@ -13,6 +13,10 @@
 
 ## 用例
 
+![](https://github.com/daiker0330/ChocAn/wiki/use_case_1.png)
+
+![](https://github.com/daiker0330/ChocAn/wiki/use_case_2.png)
+
 ### 会员
 
 - 向ChocAn付费
