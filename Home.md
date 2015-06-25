@@ -6,7 +6,7 @@ Welcome to the ChocAn wiki!
 
 ### 架构
 
-![](architecture.png)
+![](https://raw.githubusercontent.com/wiki/daiker0330/ChocAn/architecture.png)
 
 ## 分工参考
 
