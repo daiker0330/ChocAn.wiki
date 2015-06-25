@@ -4,6 +4,10 @@ Welcome to the ChocAn wiki!
 
 ## [Requirement Analysis](Requirement Analysis)
 
+### 架构
+
+![](http://github.com/daiker0330/ChocAn/wiki/architecture.png)
+
 ## 分工参考
 
 ### 网络通信
